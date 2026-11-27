@@ -1,0 +1,20 @@
+# Python & Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw class archives / large photo folders (excluded from git)
+compressed-attachments/
+compressed-attachments.zip
+student_submissions/
+extracted_rars/
+images/
+cleaning_log.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
